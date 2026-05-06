@@ -1,0 +1,116 @@
+
+* {
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+}
+
+.navbar {
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 10px 40px; 
+    background-color: rgba(0, 0, 0, 0.6); 
+    color: white; 
+    z-index: 1000; 
+    
+}
+
+
+.logo {
+    font-size: 24px; 
+    font-weight: bold; 
+}
+
+
+.menu {
+    list-style: none; 
+    display: flex; 
+    gap: 20px; 
+}
+
+.menu a {
+    text-decoration: none; 
+    color: white; 
+    font-weight: bold; 
+    transition: 0.3s; 
+}
+
+
+.menu a:hover {
+    color: #0b234e; 
+}
+
+
+.hero {
+    height: 100vh; 
+    background: url('as\ \(1\).png') 
+    no-repeat center center/cover; 
+   
+    display: flex; 
+    align-items: center; 
+}
+
+.contenido {
+    margin-left: 45%; 
+    color: white; 
+    max-width: 500px; 
+}
+
+h1 {
+    font-size: 48px;
+    margin-bottom: 20px; 
+}
+
+p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.botones {
+    display: flex; 
+    gap: 15px; 
+}
+
+
+.botones a {
+    text-decoration: none; 
+    padding: 12px 20px; 
+    border-radius: 5px; 
+    font-weight: bold; 
+    transition: 0.3s; 
+}
+
+
+.login {
+    background-color: white;
+    color: #333; 
+}
+
+
+.login:hover {
+    background-color: #ddd; 
+}
+.registro {
+    background-color: #007BFF; 
+    color: white;
+}
+
+.registro:hover {
+    background-color: #0056b3; 
+}
+
+
+.seccion {
+    padding: 100px 20px; 
+    text-align: center; 
+}
+.logo img {
+    height: 40px; 
+    width: auto; 
+    border-radius: 6px;
+}
